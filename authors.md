@@ -26,14 +26,15 @@ Source:
 [`inst/CITATION`](https://github.com/openwashdata/wasteskipsblantyre/blob/main/inst/CITATION)
 
 Yesaya M, Msuku L, Schöbitz L, Tilley E, Loos S, Seemann-Ricard N
-(????). “wasteskipsblantyre: Locations of Public Waste Skips in
+(2026). “wasteskipsblantyre: Locations of Public Waste Skips in
 Blantyre, Malawi.”
 [doi:10.5281/zenodo.6470364](https://doi.org/10.5281/zenodo.6470364).
 <https://openwashdata.github.io/wasteskipsblantyre/>.
 
-    @Misc{yesaya_etall,
+    @Misc{yesaya_etall:2026,
       title = {wasteskipsblantyre: Locations of Public Waste Skips in Blantyre, Malawi},
       author = {Mabvuto Yesaya and Limbani Msuku and Lars Schöbitz and Elizabeth Tilley and Sebastian Camilo Loos and Nicolas Seemann-Ricard},
+      year = {2026},
       doi = {10.5281/zenodo.6470364},
       url = {https://openwashdata.github.io/wasteskipsblantyre/},
       abstract = {An R data package containing the locations of public waste skips in Blantyre, Malawi, updated in 2023, with the number of skips, vehicle access and the fill-up times reported at each location, and the points of interest for their collection (depot, dump site, compost site and gas stations).},
