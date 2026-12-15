@@ -12,3 +12,4 @@
 ^citation.R
 ^_brand\.yml$
 ^logos$
+^\.zenodo\.json$
